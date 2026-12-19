@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archipelago Post — island mail flight</title>
+<meta name="description" content="Fly a little orange post plane over a sunset archipelago: thread golden rings, drop parcels over villages, land on Post Office Isle.">
+<style>
+  html, body { margin: 0; height: 100%; background: #0b2239; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center;
+          background: radial-gradient(120% 100% at 50% 0%, #17456b 0%, #0b2239 70%); }
+  canvas { display: block; width: min(100vw, calc(100vh * 16 / 9));
+           height: min(100vh, calc(100vw * 9 / 16));
+           box-shadow: 0 18px 60px rgba(0,0,0,.55); border-radius: 6px; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720" aria-label="Archipelago Post flight game"></canvas></div>
+<script src="src/world.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
